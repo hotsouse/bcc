@@ -1,0 +1,7 @@
+paddleocr
+paddlepaddle
+pandas
+Pillow
+PyMuPDF
+streamlit
+python-dotenv
